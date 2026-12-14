@@ -1,5 +1,7 @@
 # VivaDecor 🌿
 
+<p align="center">Built by <a href="https://skovalev.com">Sergey Kovalev</a></p>
+
 ![VivaDecor Banner](./img/ui/logo.png)
 
 **VivaDecor** is a modern, fully responsive static website showcasing decor products and services. The site is built with modern web technologies and optimized for performance, SEO, and mobile devices.
